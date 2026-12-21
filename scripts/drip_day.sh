@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+﻿#!/usr/bin/env bash
 set -euo pipefail
 
 if [[ $# != 1 || ! $1 =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
@@ -13,8 +13,8 @@ python3 - "$1" <<'PY'
 import datetime, json, pathlib, shutil, subprocess, sys
 root = pathlib.Path.cwd()
 date = datetime.date.fromisoformat(sys.argv[1])
-state_path = root / ".codex/state.json"
-manifest_path = root / ".codex/day_manifest.json"
+state_path = root / ".hydroguard/state.json"
+manifest_path = root / ".hydroguard/day_manifest.json"
 state = json.loads(state_path.read_text())
 manifest = json.loads(manifest_path.read_text())
 if date < datetime.date.fromisoformat(state["start_date"]):
@@ -26,7 +26,7 @@ if date != expected:
 item = next((d for d in manifest["days"] if d["day"] == next_day), None)
 if item is None:
     raise SystemExit("all 42 days are complete")
-stage = root / ".codex/staged_days" / f"day-{next_day:02d}"
+stage = root / ".hydroguard/staged_days" / f"day-{next_day:02d}"
 for rel in item["files"]:
     source, target = stage / rel, root / rel
     if not source.is_file():
