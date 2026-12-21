@@ -1,0 +1,553 @@
+{
+  "project": "HydroGuard",
+  "days": [
+    {
+      "day": 1,
+      "task": "Repo skeleton, configs, and BattLeDIM ingestion",
+      "summary": "Add the project skeleton and CSV loader",
+      "commit_message": "Start HydroGuard with BattLeDIM ingestion",
+      "files": [
+        "src/hydroguard/__init__.py",
+        "src/hydroguard/ingest.py",
+        "src/hydroguard/cli.py",
+        "configs/default.yaml",
+        "tests/test_ingest.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 2,
+      "task": "Telemetry schema and quality audit",
+      "summary": "Define telemetry rows and basic quality checks",
+      "commit_message": "Add telemetry quality audit",
+      "files": [
+        "src/hydroguard/telemetry.py",
+        "configs/day_02.yaml",
+        "tests/test_telemetry_02.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 3,
+      "task": "Leak-free splits and data quality gate",
+      "summary": "Split by scenario and reject weak inputs",
+      "commit_message": "Add leak-free data splits",
+      "files": [
+        "src/hydroguard/splits.py",
+        "configs/day_03.yaml",
+        "tests/test_splits_03.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 4,
+      "task": "EPANET topology graph and feature store",
+      "summary": "Load a small network graph and store features",
+      "commit_message": "Add network topology features",
+      "files": [
+        "src/hydroguard/topology.py",
+        "configs/day_04.yaml",
+        "tests/test_topology_04.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 5,
+      "task": "Baseline residual forecaster",
+      "summary": "Estimate expected flow from recent readings",
+      "commit_message": "Add residual baseline",
+      "files": [
+        "src/hydroguard/forecast.py",
+        "configs/day_05.yaml",
+        "tests/test_forecast_05.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 6,
+      "task": "Event-level evaluation harness",
+      "summary": "Score alerts against labeled leak events",
+      "commit_message": "Add event evaluation",
+      "files": [
+        "src/hydroguard/evaluation.py",
+        "configs/day_06.yaml",
+        "tests/test_evaluation_06.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 7,
+      "task": "Week 1 checkpoint and baseline freeze",
+      "summary": "Save the first checkpoint notes",
+      "commit_message": "Record week one baseline",
+      "files": [
+        "src/hydroguard/checkpoint.py",
+        "configs/day_07.yaml",
+        "tests/test_checkpoint_07.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 8,
+      "task": "Operating regime clustering",
+      "summary": "Group simple demand regimes",
+      "commit_message": "Add operating regimes",
+      "files": [
+        "src/hydroguard/regimes.py",
+        "configs/day_08.yaml",
+        "tests/test_regimes_08.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 9,
+      "task": "Physics-informed residual features",
+      "summary": "Add pressure and flow consistency features",
+      "commit_message": "Add hydraulic residual features",
+      "files": [
+        "src/hydroguard/physics.py",
+        "configs/day_09.yaml",
+        "tests/test_physics_09.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 10,
+      "task": "Sequence forecaster experiment",
+      "summary": "Try a small rolling sequence forecast",
+      "commit_message": "Add sequence forecast experiment",
+      "files": [
+        "src/hydroguard/sequence.py",
+        "configs/day_10.yaml",
+        "tests/test_sequence_10.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 11,
+      "task": "Change-point and CUSUM detector",
+      "summary": "Flag sustained residual shifts",
+      "commit_message": "Add CUSUM detector",
+      "files": [
+        "src/hydroguard/cusum.py",
+        "configs/day_11.yaml",
+        "tests/test_cusum_11.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 12,
+      "task": "Uncertainty calibration layer",
+      "summary": "Expose a rough confidence interval",
+      "commit_message": "Add forecast uncertainty",
+      "files": [
+        "src/hydroguard/uncertainty.py",
+        "configs/day_12.yaml",
+        "tests/test_uncertainty_12.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 13,
+      "task": "Sensor-dropout stress harness",
+      "summary": "Measure behavior with missing sensors",
+      "commit_message": "Add sensor dropout checks",
+      "files": [
+        "src/hydroguard/stress.py",
+        "configs/day_13.yaml",
+        "tests/test_stress_13.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 14,
+      "task": "Week 2 checkpoint and model selection",
+      "summary": "Choose and document the current detector",
+      "commit_message": "Pick a week two detector",
+      "files": [
+        "src/hydroguard/selection.py",
+        "configs/day_14.yaml",
+        "tests/test_selection_14.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 15,
+      "task": "Leak type classifier (burst vs seepage)",
+      "summary": "Classify fast and slow leak patterns",
+      "commit_message": "Add leak type classifier",
+      "files": [
+        "src/hydroguard/classification.py",
+        "configs/day_15.yaml",
+        "tests/test_classification_15.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 16,
+      "task": "Candidate zone generator",
+      "summary": "Map alerts to candidate network zones",
+      "commit_message": "Add candidate zones",
+      "files": [
+        "src/hydroguard/zones.py",
+        "configs/day_16.yaml",
+        "tests/test_zones_16.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 17,
+      "task": "Topology-aware localization ranker",
+      "summary": "Rank zones using nearby evidence",
+      "commit_message": "Rank leak locations",
+      "files": [
+        "src/hydroguard/localization.py",
+        "configs/day_17.yaml",
+        "tests/test_localization_17.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 18,
+      "task": "Hydraulic simulation cross-check",
+      "summary": "Compare features with a simple hydraulic check",
+      "commit_message": "Add hydraulic cross-check",
+      "files": [
+        "src/hydroguard/simulation.py",
+        "configs/day_18.yaml",
+        "tests/test_simulation_18.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 19,
+      "task": "Multi-leak and overlap stress tests",
+      "summary": "Exercise overlapping alert windows",
+      "commit_message": "Check overlapping leaks",
+      "files": [
+        "src/hydroguard/overlap.py",
+        "configs/day_19.yaml",
+        "tests/test_overlap_19.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 20,
+      "task": "Localization ablation suite",
+      "summary": "Compare ranking with features removed",
+      "commit_message": "Add localization ablations",
+      "files": [
+        "src/hydroguard/ablation.py",
+        "configs/day_20.yaml",
+        "tests/test_ablation_20.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 21,
+      "task": "Week 3 checkpoint and localization freeze",
+      "summary": "Record the selected localization path",
+      "commit_message": "Freeze localization baseline",
+      "files": [
+        "src/hydroguard/checkpoint.py",
+        "configs/day_21.yaml",
+        "tests/test_checkpoint_21.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 22,
+      "task": "Flow-loss and volume estimator",
+      "summary": "Estimate lost flow and volume",
+      "commit_message": "Estimate leak volume",
+      "files": [
+        "src/hydroguard/volume.py",
+        "configs/day_22.yaml",
+        "tests/test_volume_22.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 23,
+      "task": "Criticality and cost schema",
+      "summary": "Describe repair cost and asset criticality",
+      "commit_message": "Add dispatch cost schema",
+      "files": [
+        "src/hydroguard/dispatch_schema.py",
+        "configs/day_23.yaml",
+        "tests/test_dispatch_schema_23.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 24,
+      "task": "Dispatch optimizer / knapsack ranker",
+      "summary": "Fit candidate repairs into crew capacity",
+      "commit_message": "Rank dispatch jobs",
+      "files": [
+        "src/hydroguard/dispatch.py",
+        "configs/day_24.yaml",
+        "tests/test_dispatch_24.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 25,
+      "task": "Dispatch simulation vs baselines",
+      "summary": "Compare dispatch orders on sample jobs",
+      "commit_message": "Simulate dispatch choices",
+      "files": [
+        "src/hydroguard/dispatch_eval.py",
+        "configs/day_25.yaml",
+        "tests/test_dispatch_eval_25.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 26,
+      "task": "Evidence and attribution extractor",
+      "summary": "Explain which signals led to an incident",
+      "commit_message": "Add incident evidence",
+      "files": [
+        "src/hydroguard/evidence.py",
+        "configs/day_26.yaml",
+        "tests/test_evidence_26.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 27,
+      "task": "Grounded incident copilot",
+      "summary": "Build a short summary from known evidence",
+      "commit_message": "Add incident summary",
+      "files": [
+        "src/hydroguard/copilot.py",
+        "configs/day_27.yaml",
+        "tests/test_copilot_27.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 28,
+      "task": "Week 4 checkpoint and end-to-end dry run",
+      "summary": "Run the full demo path on sample data",
+      "commit_message": "Run week four dry run",
+      "files": [
+        "src/hydroguard/checkpoint.py",
+        "configs/day_28.yaml",
+        "tests/test_checkpoint_28.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 29,
+      "task": "FastAPI inference service",
+      "summary": "Expose a health and inference endpoint",
+      "commit_message": "Add inference API",
+      "files": [
+        "src/hydroguard/api.py",
+        "configs/day_29.yaml",
+        "tests/test_api_29.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 30,
+      "task": "Interactive map and timeline UI",
+      "summary": "Add a small local incident view",
+      "commit_message": "Add incident dashboard",
+      "files": [
+        "src/hydroguard/dashboard.py",
+        "configs/day_30.yaml",
+        "tests/test_dashboard_30.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 31,
+      "task": "Alert fatigue and hysteresis tuning",
+      "summary": "Require persistence before opening alerts",
+      "commit_message": "Tune alert hysteresis",
+      "files": [
+        "src/hydroguard/hysteresis.py",
+        "configs/day_31.yaml",
+        "tests/test_hysteresis_31.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 32,
+      "task": "Automated unit and integration tests",
+      "summary": "Cover the main data and API paths",
+      "commit_message": "Add project tests",
+      "files": [
+        "src/hydroguard/tests_more.py",
+        "configs/day_32.yaml",
+        "tests/test_tests_more_32.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 33,
+      "task": "Reproducibility and containerization",
+      "summary": "Pin simple run steps and add a container",
+      "commit_message": "Add reproducible container",
+      "files": [
+        "src/hydroguard/container.py",
+        "configs/day_33.yaml",
+        "tests/test_container_33.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 34,
+      "task": "Drift and monitoring hooks",
+      "summary": "Track feature changes over time",
+      "commit_message": "Add drift monitor",
+      "files": [
+        "src/hydroguard/drift.py",
+        "configs/day_34.yaml",
+        "tests/test_drift_34.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 35,
+      "task": "Week 5 checkpoint and code freeze",
+      "summary": "Write down the frozen demo setup",
+      "commit_message": "Freeze week five demo",
+      "files": [
+        "src/hydroguard/checkpoint.py",
+        "configs/day_35.yaml",
+        "tests/test_checkpoint_35.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 36,
+      "task": "Full ablation table and error analysis",
+      "summary": "Summarize a few known failure cases",
+      "commit_message": "Add error analysis",
+      "files": [
+        "src/hydroguard/error_analysis.py",
+        "configs/day_36.yaml",
+        "tests/test_error_analysis_36.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 37,
+      "task": "Architecture and failure-mode writeup",
+      "summary": "Document main components and limits",
+      "commit_message": "Document architecture",
+      "files": [
+        "src/hydroguard/architecture.py",
+        "configs/day_37.yaml",
+        "tests/test_architecture_37.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 38,
+      "task": "Demo recording and repro walkthrough",
+      "summary": "Add steps for reproducing the demo",
+      "commit_message": "Write demo walkthrough",
+      "files": [
+        "src/hydroguard/demo.py",
+        "configs/day_38.yaml",
+        "tests/test_demo_38.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 39,
+      "task": "External review and hardening pass",
+      "summary": "Record review items and basic safeguards",
+      "commit_message": "Harden demo inputs",
+      "files": [
+        "src/hydroguard/hardening.py",
+        "configs/day_39.yaml",
+        "tests/test_hardening_39.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 40,
+      "task": "Portfolio polish and repo hygiene",
+      "summary": "Tidy the project landing page",
+      "commit_message": "Tidy project docs",
+      "files": [
+        "src/hydroguard/hygiene.py",
+        "configs/day_40.yaml",
+        "tests/test_hygiene_40.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 41,
+      "task": "Buffer / stretch experiment",
+      "summary": "Try a simple threshold comparison",
+      "commit_message": "Compare alert thresholds",
+      "files": [
+        "src/hydroguard/thresholds.py",
+        "configs/day_41.yaml",
+        "tests/test_thresholds_41.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    {
+      "day": 42,
+      "task": "Final release and interview prep sheet",
+      "summary": "Add release notes and interview prompts",
+      "commit_message": "Prepare final release notes",
+      "files": [
+        "src/hydroguard/release.py",
+        "configs/day_42.yaml",
+        "tests/test_release_42.py",
+        "README.md",
+        "requirements.txt"
+      ]
+    }
+  ]
+}
