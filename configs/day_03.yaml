@@ -1,0 +1,9 @@
+task: Leak-free splits and data quality gate
+enabled: true
+scenario_key: scenario_id
+seed: 42
+min_scenarios: 3
+ratios:
+  train: 0.70
+  validation: 0.15
+  test: 0.15
