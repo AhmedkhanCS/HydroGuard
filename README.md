@@ -1,5 +1,5 @@
 # HydroGuard
 
-EPANET topology graph and feature store.
+Baseline residual forecaster.
 
-This staged slice adds the topology entry point.
+This staged slice adds the forecast entry point.
