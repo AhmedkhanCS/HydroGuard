@@ -1,5 +1,5 @@
 # HydroGuard
 
-Baseline residual forecaster.
+Event-level evaluation harness.
 
-This staged slice adds the forecast entry point.
+This staged slice adds the evaluation entry point.
