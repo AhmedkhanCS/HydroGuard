@@ -1,5 +1,5 @@
 # HydroGuard
 
-Event-level evaluation harness.
+Week 1 checkpoint and baseline freeze.
 
-This staged slice adds the evaluation entry point.
+This staged slice adds the checkpoint entry point.
